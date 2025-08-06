@@ -1,0 +1,2 @@
+var g_data = {"3":{"pr":"/tb","ty":2,"dui":1,"dun":"work.tb","cvgs":[{"h":["\\/tb/deskew_cov ",2,1,9,4],"sc":[1,119],"cov":[544,544,100.00],"opts":{"goal":"100"}},{"h":["/tb/deskew",1,1,4],"sc":[1,101],"cov":[544,544,100.00],"opts":{"goal":"100"}}]}};
+processCovergroupsData(g_data);
